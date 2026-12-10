@@ -99,10 +99,4 @@ Carros-eletricos-atv-4/
 └── prints/
 ```
 
-## Como rodar localmente
 
-O catálogo usa `fetch("dados.json")`, então abra com um servidor local (por exemplo, a extensão Live Server do VS Code). Abrir o arquivo direto no navegador mostra uma mensagem de erro no catálogo.
-
-## Observação sobre os dados
-
-Preços e autonomias dos modelos são aproximados e servem apenas para fins didáticos.
