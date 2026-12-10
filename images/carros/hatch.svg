@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" role="img" aria-label="Hatch">
+  <rect width="400" height="200" fill="#e3f1e4"/>
+  <ellipse cx="200" cy="172" rx="155" ry="7" fill="#1b5e20" opacity=".18"/>
+  <path d="M48 150V118Q50 104 66 100L118 92Q138 62 172 58H236Q266 60 282 90L336 98Q352 102 352 118V150Z" fill="#2e7d32"/>
+  <path d="M136 90Q150 68 176 66H200V92ZM210 66H234Q256 68 268 90H210Z" fill="#ffe5d0"/>
+  <path d="M215 74 198 100h11l-3 17 16-24h-10z" fill="#ffe5d0" opacity=".9"/>
+  <circle cx="118" cy="150" r="25" fill="#1f2a1f"/>
+  <circle cx="118" cy="150" r="12" fill="#b7c9a8"/>
+  <circle cx="118" cy="150" r="4" fill="#1f2a1f"/>
+  <circle cx="284" cy="150" r="25" fill="#1f2a1f"/>
+  <circle cx="284" cy="150" r="12" fill="#b7c9a8"/>
+  <circle cx="284" cy="150" r="4" fill="#1f2a1f"/>
+</svg>

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="claro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo de carros elétricos e híbridos: busque e compare</title>
+  <meta name="description" content="Catálogo dinâmico de carros elétricos e híbridos vendidos no Brasil: filtre por tipo e categoria, veja detalhes, compare modelos e salve seus favoritos.">
+  <link rel="canonical" href="https://kauasilvestre2008-lang.github.io/Carros-eletricos-atv-4/catalogo.html">
+  <meta name="theme-color" content="#1b5e20">
+
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Carros Elétricos">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Catálogo de carros elétricos e híbridos: busque e compare">
+  <meta property="og:description" content="Filtre, compare e salve seus favoritos entre carros elétricos e híbridos.">
+  <meta property="og:url" content="https://kauasilvestre2008-lang.github.io/Carros-eletricos-atv-4/catalogo.html">
+  <meta property="og:image" content="https://kauasilvestre2008-lang.github.io/Carros-eletricos-atv-4/images/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SUV elétrico azul BYD Song Plus ao lado do título Carros Elétricos">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Catálogo de carros elétricos e híbridos: busque e compare">
+  <meta name="twitter:description" content="Filtre, compare e salve seus favoritos entre carros elétricos e híbridos.">
+  <meta name="twitter:image" content="https://kauasilvestre2008-lang.github.io/Carros-eletricos-atv-4/images/og-image.jpg">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/tema.js"></script>
+  <script src="js/menu.js" defer></script>
+  <script src="js/catalogo.js" defer></script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://kauasilvestre2008-lang.github.io/Carros-eletricos-atv-4/catalogo.html#pagina",
+      "url": "https://kauasilvestre2008-lang.github.io/Carros-eletricos-atv-4/catalogo.html",
+      "name": "Catálogo de carros elétricos e híbridos: busque e compare",
+      "description": "Catálogo dinâmico de carros elétricos e híbridos vendidos no Brasil: filtre por tipo e categoria, veja detalhes, compare modelos e salve seus favoritos.",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://kauasilvestre2008-lang.github.io/Carros-eletricos-atv-4/#website"
+      },
+      "dateModified": "2026-12-09",
+      "author": {
+        "@type": "Person",
+        "name": "Kauã Silvestre Vilas Boas"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Carros elétricos",
+          "item": "https://kauasilvestre2008-lang.github.io/Carros-eletricos-atv-4/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Catálogo",
+          "item": "https://kauasilvestre2008-lang.github.io/Carros-eletricos-atv-4/catalogo.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="topo-barra">
+      <a class="marca" href="index.html">⚡ Carros Elétricos</a>
+      <div class="acoes">
+        <button type="button" id="btn-tema" class="btn-topo" aria-pressed="false">Tema escuro</button>
+        <button type="button" id="btn-menu" class="btn-topo btn-menu" aria-expanded="false" aria-controls="menu-principal">Menu</button>
+      </div>
+    </div>
+    <nav id="menu-principal" aria-label="Navegação principal">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="recarga-de-carro-eletrico.html">Recarga</a></li>
+        <li><a href="bateria-de-carro-eletrico.html">Bateria</a></li>
+        <li><a href="catalogo.html" aria-current="page">Catálogo</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+    <div class="apresentacao">
+      <h1>Catálogo de carros</h1>
+      <p>Filtre por tipo e categoria, veja detalhes, compare modelos e salve favoritos</p>
+    </div>
+  </header>
+
+  <div class="layout">
+
+    <main id="conteudo" tabindex="-1">
+
+      <section aria-labelledby="titulo-filtros">
+        <h2 id="titulo-filtros">Filtros</h2>
+        <form id="filtros" class="painel" aria-label="Filtros do catálogo">
+          <fieldset class="grupo-filtros">
+            <legend>Tipo de motorização</legend>
+            <div class="botoes-filtro" id="filtro-tipo">
+              <button type="button" class="filtro ativo" data-grupo="tipo" data-valor="" aria-pressed="true">Todos</button>
+              <button type="button" class="filtro" data-grupo="tipo" data-valor="BEV" aria-pressed="false">BEV (elétrico)</button>
+              <button type="button" class="filtro" data-grupo="tipo" data-valor="PHEV" aria-pressed="false">PHEV (híbrido plug-in)</button>
+              <button type="button" class="filtro" data-grupo="tipo" data-valor="HEV" aria-pressed="false">HEV (híbrido)</button>
+            </div>
+          </fieldset>
+          <fieldset class="grupo-filtros">
+            <legend>Categoria</legend>
+            <div class="botoes-filtro" id="filtro-categoria">
+              <button type="button" class="filtro ativo" data-grupo="categoria" data-valor="" aria-pressed="true">Todas</button>
+            </div>
+          </fieldset>
+          <div class="controles">
+            <p>
+              <label for="busca">Buscar por nome ou característica</label>
+              <input type="search" id="busca" name="busca" autocomplete="off" placeholder="Ex.: BYD, urbano">
+            </p>
+            <p>
+              <label for="ordem">Ordenar por</label>
+              <select id="ordem" name="ordem">
+                <option value="nome">Nome (A–Z)</option>
+                <option value="preco-asc">Menor preço</option>
+                <option value="preco-desc">Maior preço</option>
+                <option value="autonomia-desc">Maior autonomia</option>
+              </select>
+            </p>
+            <p>
+              <input type="checkbox" id="so-favoritos" name="so-favoritos">
+              <label for="so-favoritos">Mostrar só favoritos</label>
+            </p>
+          </div>
+        </form>
+      </section>
+
+      <section aria-labelledby="titulo-resumo">
+        <h2 id="titulo-resumo">Resumo da seleção</h2>
+        <dl class="resumo" id="resumo">
+          <div><dt>Total de carros</dt><dd id="r-total">–</dd></div>
+          <div><dt>Preço médio</dt><dd id="r-media">–</dd></div>
+          <div><dt>Mais barato</dt><dd id="r-menor">–</dd></div>
+          <div><dt>Mais caro</dt><dd id="r-maior">–</dd></div>
+          <div><dt>Autonomia média</dt><dd id="r-autonomia">–</dd></div>
+        </dl>
+      </section>
+
+      <section id="comparador" class="comparador" aria-labelledby="titulo-comparador" hidden>
+        <h2 id="titulo-comparador">Comparador</h2>
+        <div class="tabela-rolavel" role="region" aria-label="Comparação dos modelos escolhidos; role para os lados se necessário" tabindex="0">
+          <table id="comp-tabela">
+            <caption>Modelos escolhidos para comparação</caption>
+          </table>
+        </div>
+        <p class="acoes-comp"><button type="button" id="comp-limpar" class="btn-sec">Limpar comparação</button></p>
+      </section>
+
+      <section aria-labelledby="titulo-lista">
+        <h2 id="titulo-lista">Carros</h2>
+        <p id="contador" class="contador" role="status" aria-live="polite">Carregando catálogo…</p>
+        <p id="erro" class="aviso aviso-erro" role="alert" hidden></p>
+        <p id="vazio" class="vazio" hidden>Nenhum carro encontrado com esses filtros. Tente outra busca ou volte para “Todos” e “Todas”.</p>
+        <div id="lista" class="grade-itens"></div>
+      </section>
+
+      <dialog id="dialogo" aria-labelledby="dlg-titulo">
+        <div class="dialog-corpo">
+          <h2 id="dlg-titulo">Detalhes</h2>
+          <img id="dlg-img" src="images/carros/hatch.svg" alt="" width="600" height="300">
+          <p id="dlg-legenda" class="legenda"></p>
+          <dl id="dlg-lista"></dl>
+          <button type="button" id="dlg-fechar" class="btn">Fechar</button>
+        </div>
+      </dialog>
+
+      <template id="tpl-carro">
+        <article class="item">
+          <h3 class="nome"></h3>
+          <p class="selo"></p>
+          <dl>
+            <div><dt>Categoria</dt><dd class="categoria"></dd></div>
+            <div><dt>Preço</dt><dd class="preco"></dd></div>
+            <div><dt>Autonomia</dt><dd class="autonomia"></dd></div>
+            <div><dt>Fabricante</dt><dd class="fabricante"></dd></div>
+            <div><dt>Disponibilidade</dt><dd class="disponivel"></dd></div>
+          </dl>
+          <ul class="tags"></ul>
+          <div class="acoes-item">
+            <button type="button" class="btn-sec" data-acao="detalhes">Detalhes</button>
+            <button type="button" class="btn-sec" data-acao="favoritar" aria-pressed="false"></button>
+            <button type="button" class="btn-sec" data-acao="comparar" aria-pressed="false"></button>
+          </div>
+        </article>
+      </template>
+
+    </main>
+
+    <aside aria-labelledby="titulo-aside">
+      <h2 id="titulo-aside">Sobre os dados</h2>
+      <ul>
+        <li><strong>Tipos:</strong> BEV (elétrico a bateria), PHEV (híbrido plug-in) e HEV (híbrido).</li>
+        <li><strong>Autonomia:</strong> para PHEV, é a autonomia no modo elétrico; para HEV, é 0 (não recarrega na tomada).</li>
+        <li><strong>Preços e autonomias</strong> são aproximados e servem apenas para fins didáticos.</li>
+        <li><strong>Imagens:</strong> os modelos sem foto mostram uma ilustração da categoria.</li>
+      </ul>
+      <h3>Links relacionados</h3>
+      <ul>
+        <li><a href="index.html#comparativo">Comparativo entre veículos eletrificados</a></li>
+        <li><a href="recarga-de-carro-eletrico.html">Recarga de carro elétrico</a></li>
+        <li><a href="bateria-de-carro-eletrico.html">Bateria de carro elétrico</a></li>
+      </ul>
+    </aside>
+
+  </div>
+
+  <footer>
+    <address>
+      Autor: <strong>Kauã Silvestre Vilas Boas</strong><br>
+      IFTM – Campus Uberaba Parque Tecnológico<br>
+      Contato: <a href="contato.html">formulário de contato</a>
+    </address>
+    <p><small>Atividade 4 – Linguagem de Script para Web. Atualizado em <time datetime="2026-12-09">09/12/2026</time>.</small></p>
+  </footer>
+
+</body>
+</html>
